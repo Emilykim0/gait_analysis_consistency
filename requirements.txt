@@ -1,0 +1,23 @@
+# Core analytics
+pandas==2.2.2
+numpy==1.26.4
+scipy==1.13.1
+scikit-learn==1.5.1
+statsmodels==0.14.2
+
+# Visualization / reporting
+matplotlib==3.9.0
+plotly==5.22.0
+
+# Config / utils
+python-dotenv==1.0.1
+
+# ---- Optional (주석 해제시 설치) ----
+# AutoML (method1/velocity_automl.py에서 사용 시)
+# pycaret==3.3.2
+
+# Windows에서 Access(MDB) 직접 읽기용 (선택)
+# pyodbc==5.1.0
+
+# Linux/WSL에서 MDB 추출은 보통 시스템 패키지 사용
+# (apt로 설치) mdbtools

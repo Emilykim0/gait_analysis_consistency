@@ -1,0 +1,67 @@
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.code-workspace
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Envs
+.env
+.env.*
+!*.env.example
+
+# Logs / temp
+*.log
+*.tmp
+*.bak
+
+# ===== Data files (NEVER COMMIT) =====
+# Databases / spreadsheets / arrays / models
+*.mdb
+*.accdb
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.npy
+*.npz
+*.pkl
+*.sav
+*.mat
+
+# Raw media / large binaries / archives
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.zip
+*.7z
+*.tar
+*.gz
+
+# ===== Project-specific =====
+# method2 data outputs (keep path only)
+method2/exports/**
+!method2/exports/README.md
+!method2/exports/.gitkeep
+
+# method1 auto outputs (ignore everything inside)
+method1/Velocity_Relationship/outputs_automl/**
+method1/Velocity_Relationship/outputs_corr/**
+
+# Results: allow only images (png). Block other artifacts.
+results/**/*.csv
+results/**/*.json
+results/**/*.html
+
+# Bytecode caches anywhere
+**/__pycache__/
